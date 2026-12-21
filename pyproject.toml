@@ -1,0 +1,17 @@
+[project]
+name = "ai-experiments"
+version = "0.1.0"
+description = "Small, reproducible experiments for building AI applications"
+requires-python = ">=3.11"
+dependencies = ["openai>=2,<3"]
+
+[dependency-groups]
+dev = ["bandit>=1.8,<2", "ruff>=0.15,<1"]
+sdk = ["openai-agents>=0.2,<1"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["B", "I", "UP"]
